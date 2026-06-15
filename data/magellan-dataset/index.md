@@ -1,0 +1,1 @@
+The Magellan dataset cannot be shared under this repository's CC0 license. Thus, it can be downloaded from [this page](https://sites.google.com/site/anhaidgroup/useful-stuff/the-magellan-data-repository) or directly here: http://pages.cs.wisc.edu/~anhai/data/falcon_data/citations.tar.gz
